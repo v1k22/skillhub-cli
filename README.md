@@ -15,6 +15,10 @@ Think of it like:
 - **npm** for coding tasks
 - **pip** for automation recipes
 
+## Architecture
+
+![SkillHub Architecture](skillhub.png)
+
 ## Installation
 
 ### From PyPI (Coming Soon)
