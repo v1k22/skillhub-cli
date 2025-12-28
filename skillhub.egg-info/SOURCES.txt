@@ -1,0 +1,16 @@
+README.md
+setup.py
+skillhub/__init__.py
+skillhub/cli.py
+skillhub.egg-info/PKG-INFO
+skillhub.egg-info/SOURCES.txt
+skillhub.egg-info/dependency_links.txt
+skillhub.egg-info/entry_points.txt
+skillhub.egg-info/requires.txt
+skillhub.egg-info/top_level.txt
+skillhub/commands/__init__.py
+skillhub/core/__init__.py
+skillhub/core/config.py
+skillhub/core/registry.py
+skillhub/core/validator.py
+skillhub/utils/__init__.py
