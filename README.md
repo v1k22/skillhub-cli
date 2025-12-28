@@ -21,11 +21,13 @@ Think of it like:
 
 ## Installation
 
-### From PyPI (Coming Soon)
+### From PyPI
 
 ```bash
 pip install skillhub
 ```
+
+View on PyPI: https://pypi.org/project/skillhub/
 
 ### From Source
 
